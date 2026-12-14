@@ -18,8 +18,8 @@
     </a>
     &nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://www.credly.com/badges/46a75020-1e7b-4914-a45f-d1f37877617e/public_url" target="_blank">
-      <img src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-d1f37877617e/linkedin_thumb_image.png" alt="AWS Certified Developer - Associate" width="135" />
-    </a>
+  <img src="./aws-developer.png" alt="AWS Certified Developer - Associate" width="135" />
+</a>
   </p>
 
 </div>
