@@ -1,8 +1,11 @@
 <div align="center">
 
+
 ![Hello I am Toka](./banners.svg)
 
 **Full-Stack MERN Developer | Cloud & AWS Enthusiast**
+
+
 
 ![Full-Stack Development](https://img.shields.io/badge/FULL--STACK%20DEVELOPMENT-0077B5?style=for-the-badge)
 
