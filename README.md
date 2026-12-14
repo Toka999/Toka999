@@ -1,26 +1,27 @@
 <div align="center">
+  <img src="./banners.svg" alt="Hello I am Toka" width="520" />
 
+  <p>
+    <strong>Full-Stack MERN Developer | Cloud & AWS Enthusiast</strong>
+  </p>
 
-![Hello I am Toka](./banners.svg)
+  <p>
+    <img src="https://img.shields.io/badge/FULL--STACK%20DEVELOPMENT-0077B5?style=for-the-badge" alt="Full-Stack Development" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/CLOUD%20DEVELOPER-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Cloud Developer" />
+  </p>
 
-**Full-Stack MERN Developer | Cloud & AWS Enthusiast**
+  <br />
 
-
-
-![Full-Stack Development](https://img.shields.io/badge/FULL--STACK%20DEVELOPMENT-0077B5?style=for-the-badge)
-
-![Cloud Developer](https://img.shields.io/badge/CLOUD%20DEVELOPER-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-
-
-
-<a href="https://www.credly.com/badges/51df8b38-a1d8-47d8-b74b-1bd600e0ebb2/linked_in_profile"><img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" height="130"></a>
-
-&nbsp;&nbsp;&nbsp;
-
-<a href="https://www.credly.com/badges/46a75020-1e7b-4914-a45f-d1f37877617e/public_url"><img src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/linkedin_thumb_image.png" alt="AWS Certified Developer - Associate" height="130"></a>
-
-
-
+  <p>
+    <a href="https://www.credly.com/badges/51df8b38-a1d8-47d8-b74b-1bd600e0ebb2/linked_in_profile">
+      <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" height="130" />
+    </a>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://www.credly.com/badges/46a75020-1e7b-4914-a45f-d1f37877617e/public_url">
+      <img src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/linkedin_thumb_image.png" alt="AWS Certified Developer - Associate" height="130" />
+    </a>
+  </p>
 </div>
 
 ## About Me
